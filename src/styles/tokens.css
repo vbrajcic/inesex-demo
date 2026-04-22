@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&display=swap');
+
+:root {
+
+  /* ── Brand ─────────────────────────────────── */
+  --brand-1: #5500FF;
+  --brand-2: #8C52FF;
+  --brand-gradient: linear-gradient(135deg, #5500FF 0%, #8C52FF 100%);
+  --brand-subtle: #F0EBFF;
+
+  /* ── Home hero gradient ─────────────────────── */
+  --gradient-hero: linear-gradient(160deg, #7B5FFF 0%, #9B6FFF 50%, #C87FFF 100%);
+
+  /* ── Backgrounds ───────────────────────────── */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F2F2F1;
+  --bg-tertiary: #F1F1F1;
+  --bg-grouped-primary: #F2F2F7;
+  --bg-grouped-secondary: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+
+  /* ── Grays ─────────────────────────────────── */
+  --black: #000000;
+  --gray-1: #8A8B93;
+  --gray-2: #6A6A6B;
+  --gray-3: #C7C2C0;
+  --gray-4: #D1D4D6;
+  --gray-5: #B5B5EA;
+  --white: #FFFFFF;
+
+  /* ── Semantic colours ──────────────────────── */
+  --color-positive: #00C896;
+  --color-positive-subtle: #E6FAF5;
+  --color-negative: #FF3B30;
+  --color-negative-subtle: #FFF0F0;
+  --color-purple: #A97BE8;
+  --color-indigo: #5695B5;
+  --color-teal: #308BC7;
+  --color-blue: #5097FF;
+  --color-orange: #FF9300;
+  --color-pink: #FF205B;
+  --color-red: #FF3B30;
+  --color-yellow: #FFCC00;
+  --color-mint: #00CC2E;
+
+  /* ── Text ──────────────────────────────────── */
+  --text-primary: #000000;
+  --text-secondary: #6A6A6B;
+  --text-tertiary: #8A8B93;
+  --text-quaternary: #C7C2C0;
+  --text-inverse: #FFFFFF;
+  --text-brand: #5500FF;
+  --text-positive: #00C896;
+  --text-negative: #FF3B30;
+
+  /* ── Borders & separators ──────────────────── */
+  --border-light: rgba(60, 60, 67, 0.12);
+  --border-medium: rgba(60, 60, 67, 0.20);
+  --separator-opaque: #C6C6C8;
+  --separator-subtle: #E5E5EA;
+
+  /* ── Buttons ───────────────────────────────── */
+  --btn-primary-bg: #000000;
+  --btn-primary-text: #FFFFFF;
+  --btn-primary-radius: 999px;
+  --btn-secondary-bg: #F2F2F1;
+  --btn-secondary-text: #000000;
+  --btn-disabled-bg: #E0E0E0;
+  --btn-disabled-text: #AAAAAA;
+
+  /* ── Cards ─────────────────────────────────── */
+  --card-bg: #FFFFFF;
+  --card-radius: 16px;
+  --card-padding: 16px;
+  --card-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  --card-border: 1px solid rgba(0, 0, 0, 0.06);
+
+  /* ── Agent cards ───────────────────────────── */
+  --agent-accent: #5500FF;
+  --agent-bg: #FAFAFA;
+  --agent-border-left: 3px solid #5500FF;
+
+  /* ── Trade dial ────────────────────────────── */
+  --dial-track: #EBEBEB;
+  --dial-buy: #5500FF;
+  --dial-sell: #FF3B30;
+  --dial-size: 240px;
+
+  /* ── Rebalancer bars ───────────────────────── */
+  --bar-active: #5500FF;
+  --bar-track: #EBEBEB;
+  --bar-height: 3px;
+
+  /* ── Navigation ────────────────────────────── */
+  --nav-bg: #FFFFFF;
+  --nav-border: rgba(0, 0, 0, 0.08);
+  --nav-height: 83px;
+  --nav-active: #5500FF;
+  --nav-inactive: #C7C2C0;
+
+  /* ── Layout ────────────────────────────────── */
+  --screen-width: 390px;
+  --screen-padding-h: 20px;
+  --safe-top: 59px;
+  --safe-bottom: 34px;
+  --content-top: 88px;
+
+  /* ── Spacing ───────────────────────────────── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* ── Border radius ─────────────────────────── */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-full: 999px;
+
+  /* ── Typography ────────────────────────────── */
+  --font: 'DM Sans', -apple-system, sans-serif;
+  --font-headline: 'Roboto Flex', 'DM Sans', -apple-system, sans-serif;
+
+  --text-large-title: 34px;
+  --text-title-1: 28px;
+  --text-title-2: 22px;
+  --text-title-3: 20px;
+  --text-headline: 17px;
+  --text-body: 17px;
+  --text-callout: 16px;
+  --text-subheadline: 15px;
+  --text-footnote: 13px;
+  --text-caption-1: 12px;
+  --text-caption-2: 11px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.4;
+  --leading-body: 1.6;
+
+  /* ── Fills ─────────────────────────────────── */
+  --fill-primary: rgba(120, 120, 128, 0.20);
+  --fill-secondary: rgba(120, 120, 128, 0.16);
+  --fill-tertiary: rgba(118, 118, 128, 0.12);
+  --fill-quaternary: rgba(116, 116, 128, 0.08);
+
+  /* ── Tab toggle ────────────────────────────── */
+  --tab-bg: #F2F2F1;
+  --tab-active-bg: #FFFFFF;
+  --tab-active-shadow: 0 1px 4px rgba(0, 0, 0, 0.10);
+  --tab-radius: 999px;
+  --tab-padding: 3px;
+
+  /* ── Bottom sheet ──────────────────────────── */
+  --sheet-radius: 24px;
+  --sheet-bg: #FFFFFF;
+  --sheet-padding: 20px;
+  --sheet-handle: #D1D4D6;
+}
+
+/* ── Global range input styles ─────────────────────────────────────────────── */
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  --slider-track-fill: #2A2A2A;
+}
+
+/* Track — WebKit */
+input[type="range"]::-webkit-slider-runnable-track {
+  height: var(--bar-height);
+  border-radius: 999px;
+  background: var(--slider-track-fill);
+}
+
+/* Track — Firefox */
+input[type="range"]::-moz-range-track {
+  height: var(--bar-height);
+  border-radius: 999px;
+  background: #2A2A2A;
+  border: none;
+}
+
+/* Thumb — WebKit */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  position: relative;
+  z-index: 10;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #6500FF;
+  border: 2px solid #0A0A0A;
+  box-shadow: 0 0 0 1.25px #5500FF;
+  cursor: pointer;
+  margin-top: -6.5px;
+}
+
+/* Thumb — Firefox */
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #6500FF;
+  border: 2px solid #0A0A0A;
+  box-shadow: 0 0 0 1.25px #5500FF;
+  cursor: pointer;
+}
+
+/* Firefox filled track portion */
+input[type="range"]::-moz-range-progress {
+  height: var(--bar-height);
+  border-radius: 999px;
+  background: linear-gradient(to right, #8B5CF6, #6500FF);
+}
